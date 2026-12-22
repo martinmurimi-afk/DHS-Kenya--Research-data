@@ -1,0 +1,16 @@
+feature_1,feature_2,mean_abs_interaction
+Rainfall_2020,Mean_Temperature_2020,0.0032020422362449372
+Mean_Temperature_2020,Aridity_2020,0.0019047564746429433
+Rainfall_2020,camp_dist_km,0.0014452522727039971
+Mean_Temperature_2020,camp_dist_km,0.0011163639584233314
+Mean_Temperature_2020,m_nonet,9.487883429550915e-4
+Rainfall_2020,Aridity_2020,9.094091124254568e-4
+Elevation,Rainfall_2020,6.741159088401977e-4
+Elevation,camp_dist_km,5.690866864680689e-4
+Rainfall_2020,m_nonet,5.577252168011007e-4
+Aridity_2020,camp_dist_km,4.482802679865694e-4
+Aridity_2020,m_nonet,4.0443136682066647e-4
+Elevation,Mean_Temperature_2020,3.257008217222685e-4
+camp_dist_km,m_nonet,2.3358178782833497e-4
+camp_dist_km,m_noedu,1.920507492721389e-4
+Rainfall_2020,Enhanced_Vegetation_Index_2020,1.8797044103950462e-4

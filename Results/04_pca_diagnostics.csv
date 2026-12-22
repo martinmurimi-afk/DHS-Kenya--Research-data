@@ -1,0 +1,3 @@
+version,n_clusters,indicators_in,indicators_kept,dropped,kmo,bartlett_chisq,bartlett_df,bartlett_p,pc1_variance,components_eigen_gt1,r_pca_vs_equal
+additive,1531,7,5,m_nonet; m_female,0.7257211881285922,2433.258205835631,10,0,0.5144,1,0.9818054832595333
+intersectional,1531,15,13,m_female; m_nonet,0.8446783327877843,30451.875643486863,78,0,0.57075,3,0.9864374819617596

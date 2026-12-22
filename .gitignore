@@ -1,0 +1,21 @@
+# DHS survey data: the DHS terms of use do not allow it to be shared
+DHS decompressed/
+DHS trimmed/
+KEPR8CDT/
+
+# Original downloads (DHS zips, MAP and boundary archives)
+*.zip
+
+# Large Malaria Atlas Project rasters (download again from MAP)
+Clipped layers/
+
+# Public HDX boundaries (bulky; download again from HDX)
+Boundaries/
+
+# Cluster-level output
+Results/05_cluster_hotspots.csv
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/

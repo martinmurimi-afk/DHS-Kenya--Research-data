@@ -1,0 +1,4 @@
+variable,label,morans_i,p_value
+pfpr_2022,Malaria prevalence (PfPR 2022),0.970633887434488,0.001
+civs_intersectional,Intersectional CIVS,0.49894452149393503,0.001
+civs_additive,Additive CIVS,0.4684991648668504,0.001

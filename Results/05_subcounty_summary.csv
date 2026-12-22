@@ -1,0 +1,269 @@
+subcounty_code,n_clusters,civs_mean,pfpr_mean,share_civs_hotspot,hazard,vulnerability,risk_class,priority,subcounty_name
+KE001001,8,9.398493804976972,0.06399611756205559,0,High,Low,High hazard / Low vulnerability,FALSE,Changamwe
+KE001002,3,23.97249320618756,0.07716050992409389,0,High,Medium,High hazard / Medium vulnerability,FALSE,Jomvu
+KE001003,9,11.047210386987727,0.08172610567675696,0,High,Low,High hazard / Low vulnerability,FALSE,Kisauni
+KE001004,7,13.172385406027255,0.06872563223753657,0,High,Low,High hazard / Low vulnerability,FALSE,Nyali
+KE001005,8,10.304522207528022,0.05646317079663277,0,High,Low,High hazard / Low vulnerability,FALSE,Likoni
+KE001006,4,13.54772298943933,0.052994971163570874,0,High,Low,High hazard / Low vulnerability,FALSE,Mvita
+KE002007,12,14.843528850060006,0.056011274456977844,0,High,Low,High hazard / Low vulnerability,FALSE,Msambweni
+KE002008,7,47.9192351385835,0.036705772791590006,0.5714285714285714,Medium,High,Medium hazard / High vulnerability,FALSE,Lunga Lunga
+KE002009,6,31.74279845592882,0.060889940708875656,0.16666666666666666,High,Medium,High hazard / Medium vulnerability,FALSE,Matuga
+KE002010,9,36.51165568584726,0.08163328386015362,0.2222222222222222,High,High,High hazard / High vulnerability,TRUE,Kinango
+KE003011,6,16.920177791732034,0.1046107423802217,0,High,Low,High hazard / Low vulnerability,FALSE,Kilifi North
+KE003012,11,18.593001650329363,0.12586429986086758,0,High,Medium,High hazard / Medium vulnerability,FALSE,Kilifi South
+KE003013,5,28.12447559275529,0.11935451477766038,0,High,Medium,High hazard / Medium vulnerability,FALSE,Kaloleni
+KE003014,2,29.753626240441584,0.1213843934237957,0,High,Medium,High hazard / Medium vulnerability,FALSE,Rabai
+KE003015,2,57.112923073921536,0.10991133749485016,0,High,High,High hazard / High vulnerability,TRUE,Ganze
+KE003016,5,11.815391027812746,0.07464946210384368,0,High,Low,High hazard / Low vulnerability,FALSE,Malindi
+KE003017,6,27.334580022344465,0.07326198120911916,0,High,Medium,High hazard / Medium vulnerability,FALSE,Magarini
+KE004018,10,52.60561607718303,0.04309573210775852,1,Medium,High,Medium hazard / High vulnerability,FALSE,Garsen
+KE004019,9,41.49682850511759,0.029672129493620657,0.8888888888888888,Low,High,Low hazard / High vulnerability,FALSE,Galole
+KE004020,18,44.413820922473725,0.022132333678503827,0.3888888888888889,Low,High,Low hazard / High vulnerability,FALSE,Bura
+KE005021,4,25.04407086152412,0.04052731581032276,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Lamu East
+KE005022,28,28.479170944058673,0.036542872299573245,0.25,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Lamu West
+KE006023,8,16.056262227883835,0.04144946672022343,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Taveta
+KE006024,5,17.229052851294014,0.044818963110446926,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Wundanyi
+KE006025,9,14.195368697009373,0.04687120599879159,0,High,Low,High hazard / Low vulnerability,FALSE,Mwatate
+KE006026,11,8.587956468739183,0.05094579336318102,0,High,Low,High hazard / Low vulnerability,FALSE,Voi
+KE007027,8,19.645446657730783,0.017724702367559072,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Dujis
+KE007028,1,58.161144927480294,0.02285428717732429,0,Low,High,Low hazard / High vulnerability,FALSE,Balambala
+KE007029,1,72.5018251546041,0.02240723371505737,1,Low,High,Low hazard / High vulnerability,FALSE,Lagdera
+KE007030,6,57.48788872055631,0.023959806188941,1,Low,High,Low hazard / High vulnerability,FALSE,Dadaab
+KE007031,4,75.12771203899317,0.028883751947432756,0.75,Low,High,Low hazard / High vulnerability,FALSE,Fafi
+KE007032,10,61.50294832448763,0.031930720992386336,1,Medium,High,Medium hazard / High vulnerability,FALSE,Ijara
+KE008033,5,55.066985184798334,0.014274213835597032,0.8,Low,High,Low hazard / High vulnerability,FALSE,Wajir North
+KE008034,8,36.03495158199685,0.012450138572603459,1,Low,High,Low hazard / High vulnerability,FALSE,Wajir East
+KE008035,1,62.09093688179816,0.0146539295092225,0,Low,High,Low hazard / High vulnerability,FALSE,Tarbaj
+KE008036,4,59.369199508604034,0.016638619592413303,1,Low,High,Low hazard / High vulnerability,FALSE,Wajir West
+KE008037,3,49.5063295250173,0.015293376520276066,1,Low,High,Low hazard / High vulnerability,FALSE,Eldas
+KE008038,13,55.461885531861434,0.020433767268864006,1,Low,High,Low hazard / High vulnerability,FALSE,Wajir South
+KE009039,4,72.368224081296,0.015230866614729159,1,Low,High,Low hazard / High vulnerability,FALSE,Mandera West
+KE009040,6,71.16274498169703,0.02271046334256728,1,Low,High,Low hazard / High vulnerability,FALSE,Banissa
+KE009041,4,58.6265045743755,0.015357816824689504,1,Low,High,Low hazard / High vulnerability,FALSE,Mandera North
+KE009042,9,59.577928103721874,0.014236308323840294,1,Low,High,Low hazard / High vulnerability,FALSE,Mandera South
+KE009043,6,35.49486929800075,0.018778167975445584,0,Low,High,Low hazard / High vulnerability,FALSE,Mandera East
+KE009044,3,62.95638229474846,0.01663336499283711,1,Low,High,Low hazard / High vulnerability,FALSE,Lafey
+KE010045,12,36.684499302211684,0.015081631562982992,0.08333333333333333,Low,High,Low hazard / High vulnerability,FALSE,Moyale
+KE010046,6,66.73482649066486,0.024226299487054345,0.6666666666666666,Low,High,Low hazard / High vulnerability,FALSE,North Horr
+KE010047,7,21.978234287838806,0.02795060351490974,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Saku
+KE010048,8,73.41058002466993,0.023483328055590388,0.875,Low,High,Low hazard / High vulnerability,FALSE,Laisamis
+KE011049,23,33.680910213292954,0.030435597524046898,0.34782608695652173,Low,High,Low hazard / High vulnerability,FALSE,Isiolo North
+KE011050,10,44.373846510519364,0.0293548883870244,1,Low,High,Low hazard / High vulnerability,FALSE,Isiolo South
+KE012051,3,42.61500625917864,0.04431214431921641,1,Medium,High,Medium hazard / High vulnerability,FALSE,Igembe South
+KE012052,4,52.78577194705924,0.04551275819540024,0.75,Medium,High,Medium hazard / High vulnerability,FALSE,Igembe Central
+KE012053,4,37.12883611620444,0.04553011804819107,0,Medium,High,Medium hazard / High vulnerability,FALSE,Igembe North
+KE012054,3,31.423659254686953,0.041490109016497925,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Tigania West
+KE012055,3,46.656383574238085,0.037465035915374756,0.6666666666666666,Medium,High,Medium hazard / High vulnerability,FALSE,Tigania East
+KE012056,8,11.574134959718627,0.03725104220211506,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,North Imenti
+KE012057,2,16.60266145649551,0.03171461448073387,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Buuri
+KE012058,2,24.26588943128091,0.0383974052965641,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Cental Imenti
+KE012059,6,18.181493049487923,0.036723069846630096,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,South Imenti
+KE013060,14,17.79442141882209,0.037297174866710386,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Nithi
+KE013061,10,14.735506272201127,0.03885433040559292,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Maara
+KE013062,9,40.01834232001232,0.03251431737509038,0.1111111111111111,Medium,High,Medium hazard / High vulnerability,FALSE,Tharaka
+KE014063,16,15.351730386730884,0.03271167492493987,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Manyatta
+KE014064,8,18.571910499692486,0.03626958001405001,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Runyenjes
+KE014065,8,24.930676867734128,0.028391703963279717,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Gachoka
+KE014066,3,29.525098490719927,0.031378907461961106,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Siakago
+KE015067,4,52.483238011812844,0.032752454280853265,0.25,Medium,High,Medium hazard / High vulnerability,FALSE,Mwingi North
+KE015068,5,24.040057338776073,0.03276260271668434,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Mwingi West
+KE015069,4,32.80120362149097,0.03126138914376497,0,Medium,High,Medium hazard / High vulnerability,FALSE,Mwingi East
+KE015070,4,27.547968767236057,0.025413205381482836,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Kitui West
+KE015071,5,40.720108267562004,0.03504431843757629,0.2,Medium,High,Medium hazard / High vulnerability,FALSE,Kitui Rural
+KE015072,7,10.439431452471121,0.03047293956790651,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kitui Central
+KE015073,2,55.967217472864505,0.03193402476608753,0,Medium,High,Medium hazard / High vulnerability,FALSE,Kitui East
+KE015074,5,48.62122295224698,0.03379615470767021,0.4,Medium,High,Medium hazard / High vulnerability,FALSE,Kitui South
+KE016075,3,35.05614266955877,0.027064230293035507,0,Low,High,Low hazard / High vulnerability,FALSE,Masinga
+KE016076,3,39.33561344575888,0.03181602805852889,0,Medium,High,Medium hazard / High vulnerability,FALSE,Yatta
+KE016077,2,16.413376640534267,0.02990611549466848,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kangundo
+KE016078,5,15.26063367290009,0.027939471229910848,0,Low,Low,Low hazard / Low vulnerability,FALSE,Matungulu
+KE016079,2,29.05685544552149,0.03269466571509838,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Kathiani
+KE016080,14,3.8622387993995533,0.03177521364497287,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Mavoko
+KE016081,6,11.947725623619618,0.03074713237583637,0,Low,Low,Low hazard / Low vulnerability,FALSE,Machakos Town
+KE016082,3,23.39057380157028,0.03585183372100194,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Mwala
+KE017083,5,39.75744109533959,0.03490104004740715,0,Medium,High,Medium hazard / High vulnerability,FALSE,Mbooni
+KE017084,4,26.04213916637417,0.03543545678257942,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Kilome
+KE017085,2,43.37892432941322,0.03769167698919773,0,Medium,High,Medium hazard / High vulnerability,FALSE,Kaiti
+KE017086,13,22.474030953076447,0.04090370123202984,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Makueni
+KE017087,6,22.071582313021764,0.038772208616137505,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Kibwezi West
+KE017088,6,16.92890616790323,0.04690029285848141,0,High,Low,High hazard / Low vulnerability,FALSE,Kibwezi East
+KE018090,2,25.288592632588795,0.017584222368896,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Kipipiri
+KE018092,3,30.102986173526162,0.028238460421562188,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Ol Jorok
+KE019094,3,12.409812067708186,0.032855413854122155,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Tetu
+KE019095,4,11.707774210967772,0.025542873889207836,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kieni
+KE019096,7,11.47147972030108,0.03097749634512833,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Mathira
+KE019097,5,13.37793842507429,0.030940637364983557,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Othaya
+KE019098,3,21.060003880463285,0.030120600635806714,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Mukurweni
+KE019099,8,10.275500018230996,0.03059788164682686,0,Low,Low,Low hazard / Low vulnerability,FALSE,Nyeri Town
+KE020100,13,10.331644361362958,0.02734269244739642,0,Low,Low,Low hazard / Low vulnerability,FALSE,Mwea
+KE020101,7,10.147975982481132,0.03280198121709483,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Gichugu
+KE020102,9,16.35220341781402,0.028615204410420522,0,Low,Low,Low hazard / Low vulnerability,FALSE,Ndia
+KE020103,6,10.259826026316569,0.03127751251061757,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Kirinyaga Central
+KE021104,3,22.64129515448106,0.030871505538622536,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Kangema
+KE021105,3,14.316402302999114,0.03107555458943049,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Mathioya
+KE021106,8,15.615798718694467,0.027160404250025746,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kiharu
+KE021107,4,22.347622224346438,0.029885043390095234,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Kigumo
+KE021108,8,13.268608579904516,0.02868801215663552,0,Low,Low,Low hazard / Low vulnerability,FALSE,Maragwa
+KE021109,4,12.403744267563349,0.029610972851514813,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kandara
+KE021110,5,20.265935567340723,0.02915784083306789,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Gatanga
+KE022111,4,10.154426573765168,0.030057572294026606,0,Low,Low,Low hazard / Low vulnerability,FALSE,Gatundu South
+KE022112,2,14.918962500396525,0.030573866330087178,0,Low,Low,Low hazard / Low vulnerability,FALSE,Gatundu North
+KE022113,6,8.481797577320918,0.02749500765154759,0,Low,Low,Low hazard / Low vulnerability,FALSE,Juja
+KE022114,4,4.161276448582274,0.02419488597661256,0,Low,Low,Low hazard / Low vulnerability,FALSE,Thika Town
+KE022115,2,3.3467720978158693,0.028840318322181695,0,Low,Low,Low hazard / Low vulnerability,FALSE,Ruiru
+KE022116,3,12.774295613080584,0.03376966466506322,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Githunguri
+KE022117,3,7.201431692751139,0.035018506149450936,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Kiambu
+KE022120,1,10.031380892422517,0.02885774336755275,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kikuyu
+KE022121,3,11.248553949292285,0.0192917479823033,0,Low,Low,Low hazard / Low vulnerability,FALSE,Limuru
+KE022122,4,13.162226313063279,0.02413521613925695,0,Low,Low,Low hazard / Low vulnerability,FALSE,Lari
+KE023123,3,80.618423596128,0.03382932767271995,1,Medium,High,Medium hazard / High vulnerability,FALSE,Turkana North
+KE023124,7,60.144202749012294,0.059293620820556364,1,High,High,High hazard / High vulnerability,TRUE,Turkana West
+KE023125,10,32.721261392942495,0.02185747604817152,0.1,Low,High,Low hazard / High vulnerability,FALSE,Turkana Central
+KE023126,4,82.4236092920676,0.04047468490898609,0.5,Medium,High,Medium hazard / High vulnerability,FALSE,Loima
+KE023127,6,63.43862001711548,0.025712974990407624,1,Low,High,Low hazard / High vulnerability,FALSE,Turkana South
+KE023128,4,69.59451006933483,0.0244889254681766,1,Low,High,Low hazard / High vulnerability,FALSE,Turkana East
+KE024129,13,21.746506156398016,0.028423341564260993,0.07692307692307693,Low,Medium,Low hazard / Medium vulnerability,FALSE,Kapenguria
+KE024130,5,60.32066841794437,0.03598772324621677,1,Medium,High,Medium hazard / High vulnerability,FALSE,Sigor
+KE024131,6,82.661751164059,0.055613472436865166,1,High,High,High hazard / High vulnerability,TRUE,Kacheliba
+KE024132,9,42.71639215586971,0.029394863794247304,0.5555555555555556,Low,High,Low hazard / High vulnerability,FALSE,Pokot South
+KE025133,17,31.205306803941756,0.03350604172138606,0.058823529411764705,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Samburu West
+KE025134,8,75.42170210420397,0.03817508416250348,0.75,Medium,High,Medium hazard / High vulnerability,FALSE,Samburu North
+KE025135,8,64.5091366048923,0.03347837436012924,0.875,Medium,High,Medium hazard / High vulnerability,FALSE,Samburu East
+KE026136,8,14.578738349968347,0.03136549075134098,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Kwanza
+KE026137,3,17.776945393640645,0.03927394499381383,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Endebess
+KE026138,8,10.086696369679373,0.03541214088909328,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Saboti
+KE026139,10,14.683865399331605,0.037065742537379265,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Kiminini
+KE026140,7,19.04232785828428,0.03083048973764692,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Cherangany
+KE027141,5,19.657284768570165,0.027498074620962137,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Soy
+KE027142,9,9.916706439711422,0.02581367765863736,0,Low,Low,Low hazard / Low vulnerability,FALSE,Turbo
+KE027143,7,10.113948037671113,0.024373901741845262,0,Low,Low,Low hazard / Low vulnerability,FALSE,Moiben
+KE027144,1,1.9626444332776931,0.02826892957091331,0,Low,Low,Low hazard / Low vulnerability,FALSE,Ainabkoi
+KE027145,6,5.778733539288095,0.02729752504577239,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kapseret
+KE027146,5,13.170851781888187,0.027641453593969342,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kesses
+KE028147,5,44.133655412926466,0.03825641274452209,0.8,Medium,High,Medium hazard / High vulnerability,FALSE,Marakwet East
+KE028148,8,29.737817848395235,0.02617300814017653,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Marakwet West
+KE028149,9,16.18389878836543,0.03254410210582945,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Keiyo North
+KE028150,7,28.755219404005725,0.026057253458670205,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Keiyo South
+KE029151,3,28.457570893337163,0.040004207442204155,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Tinderet
+KE029152,4,30.244893432855505,0.06192657072097063,0,High,Medium,High hazard / Medium vulnerability,FALSE,Aldai
+KE029153,6,21.619023227316113,0.033084772216777004,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Nandi Hills
+KE029154,9,24.184208209403685,0.03452671319246292,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Chesumei
+KE029155,8,20.77111701249814,0.038948530331254005,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Emgwen
+KE029156,5,34.343845711383274,0.029204864799976346,0,Low,High,Low hazard / High vulnerability,FALSE,Mosop
+KE030157,4,60.5908763710521,0.05173671804368496,1,High,High,High hazard / High vulnerability,TRUE,Tiaty
+KE030158,5,49.865142666287156,0.047085329145193096,0,High,High,High hazard / High vulnerability,TRUE,Baringo North
+KE030159,7,11.217084539257302,0.040652255394629064,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Baringo Central
+KE030160,4,24.231292505823934,0.037569791078567505,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Baringo South
+KE030161,4,24.16124583562999,0.035535781644284725,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Mogotio
+KE030162,5,4.884024554221834,0.031857240945100784,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Eldama Ravine
+KE031164,12,38.42722598260053,0.03509297718604405,0.08333333333333333,Medium,High,Medium hazard / High vulnerability,FALSE,Laikipia East
+KE031165,2,45.75973258884113,0.028917576186358925,1,Low,High,Low hazard / High vulnerability,FALSE,Laikipia North
+KE032167,3,34.402920661097504,0.027336017539103825,0,Low,High,Low hazard / High vulnerability,FALSE,Njoro
+KE032168,7,10.571146601296052,0.017159486588622836,0,Low,Low,Low hazard / Low vulnerability,FALSE,Naivasha
+KE032169,2,28.76376213890339,0.018090159632265568,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Gilgil
+KE032171,1,52.35255786503087,0.04193928092718124,0,Medium,High,Medium hazard / High vulnerability,FALSE,Kuresoi North
+KE032172,2,19.876188626889963,0.03569941036403179,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Subukia
+KE032173,3,13.57236851664772,0.027048355589310326,0,Low,Low,Low hazard / Low vulnerability,FALSE,Rongai
+KE032174,4,13.009932756836779,0.031535455491393805,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Bahati
+KE032175,3,5.745132975875427,0.02676004978517691,0,Low,Low,Low hazard / Low vulnerability,FALSE,Nakuru Town West
+KE032176,5,5.278808269804087,0.025857549160718914,0,Low,Low,Low hazard / Low vulnerability,FALSE,Nakuru Town East
+KE033177,5,35.18524805437115,0.02979470156133175,0,Low,High,Low hazard / High vulnerability,FALSE,Kilgoris
+KE033178,4,39.15213271495219,0.023298541083931916,0,Low,High,Low hazard / High vulnerability,FALSE,Emurua Dikirr
+KE033179,8,6.696005685057061,0.02118460484780371,0,Low,Low,Low hazard / Low vulnerability,FALSE,Narok North
+KE033180,3,40.31997073002446,0.018647296975056325,0,Low,High,Low hazard / High vulnerability,FALSE,Narok East
+KE033181,4,45.91880203282922,0.02135829860344529,0.25,Low,High,Low hazard / High vulnerability,FALSE,Narok South
+KE033182,5,36.34731175467458,0.022514054924249644,0.2,Low,High,Low hazard / High vulnerability,FALSE,Narok West
+KE034183,9,7.697603410041694,0.03193969031174977,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Kajiado North
+KE034184,4,16.25948468314409,0.028222832363098856,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kajiado Central
+KE034185,6,66.52941706429782,0.02195560497542222,0.5,Low,High,Low hazard / High vulnerability,FALSE,Kajiado West
+KE034186,11,9.472318708625485,0.0326542505486445,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Kajiado East
+KE034187,6,25.194634776805536,0.02674106167008479,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Kajiado South
+KE035188,2,33.93636099349982,0.0312103983014822,0,Medium,High,Medium hazard / High vulnerability,FALSE,Kipkelion East
+KE035189,4,28.325869868827596,0.035141502507030964,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Kipkelion West
+KE035190,11,13.58042132926377,0.04356948963620446,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Ainamoi
+KE035191,6,19.473071232382416,0.040637925267219543,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Buret
+KE035192,7,16.816240477289472,0.052798621356487274,0,High,Low,High hazard / Low vulnerability,FALSE,Belgut
+KE035193,4,27.132033216984198,0.0610207375138998,0,High,Medium,High hazard / Medium vulnerability,FALSE,Sigowet/Soin
+KE036194,8,17.970945282648536,0.0315839562099427,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Sotik
+KE036195,4,19.738466769380874,0.024713596329092976,0,Low,Medium,Low hazard / Medium vulnerability,FALSE,Chepalungu
+KE036196,7,15.52256409791562,0.02146728363420282,0,Low,Low,Low hazard / Low vulnerability,FALSE,Bomet East
+KE036197,7,15.392273407427693,0.02530163792627198,0,Low,Low,Low hazard / Low vulnerability,FALSE,Bomet Central
+KE036198,9,16.843628015689795,0.03447451608048545,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Konoin
+KE037199,4,31.15301562253366,0.04339629132300615,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Lugari
+KE037200,3,5.253460249052986,0.029749802003304158,0,Low,Low,Low hazard / Low vulnerability,FALSE,Likuyani
+KE037201,3,20.995419761832693,0.04538186391194661,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Malava
+KE037202,7,8.198657706619883,0.057687043611492426,0,High,Low,High hazard / Low vulnerability,FALSE,Lurambi
+KE037203,3,32.16068180849573,0.0725353832046191,0,High,Medium,High hazard / Medium vulnerability,FALSE,Navakholo
+KE037204,4,23.059895464509246,0.10752724297344685,0,High,Medium,High hazard / Medium vulnerability,FALSE,Mumias West
+KE037205,2,30.733449672368586,0.09005340561270714,0,High,Medium,High hazard / Medium vulnerability,FALSE,Mumias East
+KE037206,2,37.879216998406676,0.09277600422501564,0,High,High,High hazard / High vulnerability,TRUE,Matungu
+KE037207,3,24.09247904013318,0.11179331441720328,0,High,Medium,High hazard / Medium vulnerability,FALSE,Butere
+KE037208,2,36.35057549852651,0.11441919952630997,0,High,High,High hazard / High vulnerability,TRUE,Khwisero
+KE037209,3,23.255983603715073,0.06270575275023778,0,High,Medium,High hazard / Medium vulnerability,FALSE,Shinyalu
+KE037210,2,38.75248759965089,0.07795999944210052,0,High,High,High hazard / High vulnerability,TRUE,Ikolomani
+KE038211,7,23.539361336793455,0.08925876340695789,0,High,Medium,High hazard / Medium vulnerability,FALSE,Vihiga
+KE038212,8,15.173255275966369,0.08141248766332865,0,High,Low,High hazard / Low vulnerability,FALSE,Sabatia
+KE038213,6,20.705227484086226,0.07200843840837479,0,High,Medium,High hazard / Medium vulnerability,FALSE,Hamisi
+KE038214,7,21.93194860444502,0.10569915281874792,0,High,Medium,High hazard / Medium vulnerability,FALSE,Luanda
+KE038215,6,35.08490780801716,0.10535950089494388,0,High,High,High hazard / High vulnerability,TRUE,Emuhaya
+KE039216,3,46.60156195453607,0.08570586393276851,0,High,High,High hazard / High vulnerability,TRUE,Mt. Elgon
+KE039217,2,41.06207341667474,0.1187743991613388,0,High,High,High hazard / High vulnerability,TRUE,Sirisia
+KE039218,4,13.326466668211904,0.09185920841991901,0,High,Low,High hazard / Low vulnerability,FALSE,Kabuchai
+KE039219,3,27.90717488882465,0.11510712405045827,0,High,Medium,High hazard / Medium vulnerability,FALSE,Bumula
+KE039220,10,14.02267057143582,0.09123262837529182,0,High,Low,High hazard / Low vulnerability,FALSE,Kanduyi
+KE039221,2,10.62570095518783,0.05545148625969887,0,High,Low,High hazard / Low vulnerability,FALSE,Webuye East
+KE039222,4,22.403792572986685,0.062478747218847275,0,High,Medium,High hazard / Medium vulnerability,FALSE,Webuye West
+KE039223,6,24.825094338712137,0.06888880518575509,0,High,Medium,High hazard / Medium vulnerability,FALSE,Kimilili
+KE039224,3,22.996138015640874,0.04472715407609939,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Tongaren
+KE040225,6,33.306002589558894,0.13618253419796628,0,High,High,High hazard / High vulnerability,TRUE,Teso North
+KE040226,6,22.240077788385896,0.1582836558421453,0,High,Medium,High hazard / Medium vulnerability,FALSE,Teso South
+KE040227,4,20.236221727061306,0.14304060861468315,0,High,Medium,High hazard / Medium vulnerability,FALSE,Nambale
+KE040228,8,12.634783006249192,0.1660896260291338,0,High,Low,High hazard / Low vulnerability,FALSE,Matayos
+KE040229,5,37.42678538659336,0.1458253175020218,0,High,High,High hazard / High vulnerability,TRUE,Butula
+KE040230,3,22.070721288328517,0.17916029194990793,0,High,Medium,High hazard / Medium vulnerability,FALSE,Funyula
+KE040231,3,23.523582098253122,0.16142792999744415,0,High,Medium,High hazard / Medium vulnerability,FALSE,Budalangi
+KE041232,5,29.760977706497588,0.16169116497039795,0,High,Medium,High hazard / Medium vulnerability,FALSE,Ugenya
+KE041233,4,24.28987340379659,0.1460714042186737,0,High,Medium,High hazard / Medium vulnerability,FALSE,Ugunja
+KE041234,10,26.529587952024464,0.1525426372885704,0,High,Medium,High hazard / Medium vulnerability,FALSE,Alego Usonga
+KE041235,5,29.27930969292208,0.12352896481752396,0,High,Medium,High hazard / Medium vulnerability,FALSE,Gem
+KE041236,8,16.24638310385921,0.14337859209626913,0,High,Low,High hazard / Low vulnerability,FALSE,Bondo
+KE041237,4,32.36488551662253,0.11461770720779896,0,High,Medium,High hazard / Medium vulnerability,FALSE,Rarieda
+KE042238,10,9.612346605511949,0.08936472162604332,0,High,Low,High hazard / Low vulnerability,FALSE,Kisumu East
+KE042239,5,19.010778889738205,0.09793443828821181,0,High,Medium,High hazard / Medium vulnerability,FALSE,Kisumu West
+KE042240,6,5.834508285851392,0.08028978481888771,0,High,Low,High hazard / Low vulnerability,FALSE,Kisumu Central
+KE042241,3,41.926281542532934,0.11634192367394765,0,High,High,High hazard / High vulnerability,TRUE,Seme
+KE042242,5,23.74296074423019,0.08643451035022735,0,High,Medium,High hazard / Medium vulnerability,FALSE,Nyando
+KE042243,5,22.039653178753962,0.06734591722488403,0,High,Medium,High hazard / Medium vulnerability,FALSE,Muhoroni
+KE042244,3,29.91994671021059,0.07349898914496104,0,High,Medium,High hazard / Medium vulnerability,FALSE,Nyakach
+KE043245,5,19.47090200831847,0.07536800056695939,0,High,Medium,High hazard / Medium vulnerability,FALSE,Kasipul
+KE043246,3,48.135713113860625,0.07647620886564255,0,High,High,High hazard / High vulnerability,TRUE,Kabondo Kasipul
+KE043247,5,48.13645625619229,0.08272137194871902,0.2,High,High,High hazard / High vulnerability,TRUE,Karachuonyo
+KE043248,3,39.29098631034788,0.04686606054504712,0,High,High,High hazard / High vulnerability,TRUE,Rangwe
+KE043249,7,14.197534200759378,0.0480761065014771,0,High,Low,High hazard / Low vulnerability,FALSE,Homa Bay
+KE043250,6,33.193101885674466,0.052112445856134094,0,High,High,High hazard / High vulnerability,TRUE,Ndhiwa
+KE043251,4,21.208600941895185,0.06721895653754473,0,High,Medium,High hazard / Medium vulnerability,FALSE,Suba North
+KE043252,3,38.1582009150071,0.06014318764209747,0,High,High,High hazard / High vulnerability,TRUE,Suba South
+KE044253,4,24.70342762301435,0.044878438115119934,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Rongo
+KE044254,4,33.67993464614465,0.04883995279669762,0,High,High,High hazard / High vulnerability,TRUE,Awendo
+KE044255,6,23.380386693674243,0.05698363855481148,0,High,Medium,High hazard / Medium vulnerability,FALSE,Suna East
+KE044256,4,21.919538423726816,0.06419767532497644,0,High,Medium,High hazard / Medium vulnerability,FALSE,Suna West
+KE044257,3,44.46437789548715,0.05336771408716837,0,High,High,High hazard / High vulnerability,TRUE,Uriri
+KE044258,6,45.48912750058659,0.0700802846501271,1,High,High,High hazard / High vulnerability,TRUE,Nyatike
+KE044259,7,32.11768830220812,0.07382911603365626,0,High,Medium,High hazard / Medium vulnerability,FALSE,Kuria West
+KE044260,2,50.96282960890811,0.05365224368870258,0.5,High,High,High hazard / High vulnerability,TRUE,Kuria East
+KE045261,4,29.329326614376754,0.05351703613996506,0,High,Medium,High hazard / Medium vulnerability,FALSE,Bonchari
+KE045262,5,27.31091070898181,0.046706605702638626,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,South Mugirango
+KE045263,3,23.014630889551306,0.03386470551292101,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Bomachoge Borabu
+KE045264,5,31.55315615964866,0.03618047647178173,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Bobasi
+KE045265,2,26.27387242654776,0.049665192142128944,0,High,Medium,High hazard / Medium vulnerability,FALSE,Bomachoge Chache
+KE045266,3,39.18133406674869,0.02866388919452826,0,Low,High,Low hazard / High vulnerability,FALSE,Nyaribari Masaba
+KE045267,7,17.095066075278236,0.042022064328193665,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Nyaribari Chache
+KE045268,2,36.06487403882153,0.06140907481312752,0,High,High,High hazard / High vulnerability,TRUE,Kitutu Chache North
+KE045269,6,15.72907085407844,0.048112355172634125,0,High,Low,High hazard / Low vulnerability,FALSE,Kitutu Chache South
+KE046270,11,25.45249024616683,0.03972228193147616,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Kitutu Masaba
+KE046271,11,20.836353640154684,0.051837805319916115,0,High,Medium,High hazard / Medium vulnerability,FALSE,West Mugirango
+KE046272,7,34.22553696628094,0.055379988359553475,0,High,High,High hazard / High vulnerability,TRUE,North Mugirango
+KE046273,6,18.54939697144096,0.03351101775964101,0,Medium,Medium,Medium hazard / Medium vulnerability,FALSE,Borabu
+KE047279,4,3.046801349683048,0.030874252784997218,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Roysambu
+KE047280,1,5.113399346705625,0.02999761700630188,0,Low,Low,Low hazard / Low vulnerability,FALSE,Kasarani
+KE047285,1,6.223327112474171,0.03156470507383346,0,Medium,Low,Medium hazard / Low vulnerability,FALSE,Embakasi East
